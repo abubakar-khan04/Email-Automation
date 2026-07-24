@@ -1,0 +1,30 @@
+# Python caches and tooling
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local environments and package builds
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Editor, OS, and log files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Secrets (keep the example configuration tracked)
+.env
+.env.*
+!.env.example
